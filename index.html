@@ -1,690 +1,719 @@
 <!DOCTYPE html>
-<!--[if IE 7]><html class="no-js ie7 oldie" lang="en-US"> <![endif]-->
-<!--[if IE 8]><html class="no-js ie8 oldie" lang="en-US"> <![endif]-->
-<!--[if gt IE 8]><!-->
 <html lang="en">
-    <head>
-        <meta charset="utf-8"> 
-        
-        <!-- TITLE OF SITE -->
-        <title>GHARBI Ibrahim</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+<meta charset="utf-8">
+<title>GHARBI Ibrahim</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ibrahim Gharbi — Developer Relations Engineer, mobile software architect, Kotlin & Kotlin Multiplatform speaker.">
+<link rel="icon" href="assets/favicon.ico">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  (function () {
+    var saved = localStorage.getItem('theme');
+    var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', theme);
+  })();
+</script>
+</head>
+<body>
 
-        <!-- FAVICON -->
-        <link rel="icon" href="assets/images/favicon.ico">
-        <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-settings" viewBox="0 0 24 24"><path fill="currentColor" d="M19.14,12.94c0.04-0.3,0.06-0.61,0.06-0.94c0-0.32-0.02-0.64-0.07-0.94l2.03-1.58c0.18-0.14,0.23-0.41,0.12-0.61 l-1.92-3.32c-0.12-0.22-0.37-0.29-0.59-0.22l-2.39,0.96c-0.5-0.38-1.03-0.7-1.62-0.94L14.4,2.81c-0.04-0.24-0.24-0.41-0.48-0.41 h-3.84c-0.24,0-0.43,0.17-0.47,0.41L9.25,5.35C8.66,5.59,8.12,5.92,7.63,6.29L5.24,5.33c-0.22-0.08-0.47,0-0.59,0.22L2.74,8.87 C2.62,9.08,2.66,9.34,2.86,9.48l2.03,1.58C4.84,11.36,4.8,11.69,4.8,12s0.02,0.64,0.07,0.94l-2.03,1.58 c-0.18,0.14-0.23,0.41-0.12,0.61l1.92,3.32c0.12,0.22,0.37,0.29,0.59,0.22l2.39-0.96c0.5,0.38,1.03,0.7,1.62,0.94l0.36,2.54 c0.05,0.24,0.24,0.41,0.48,0.41h3.84c0.24,0,0.44-0.17,0.47-0.41l0.36-2.54c0.59-0.24,1.13-0.56,1.62-0.94l2.39,0.96 c0.22,0.08,0.47,0,0.59-0.22l1.92-3.32c0.12-0.22,0.07-0.47-0.12-0.61L19.14,12.94z M12,15.6c-1.98,0-3.6-1.62-3.6-3.6 s1.62-3.6,3.6-3.6s3.6,1.62,3.6,3.6S13.98,15.6,12,15.6z"/></symbol>
+  <symbol id="i-work" viewBox="0 0 24 24"><path fill="currentColor" d="M20,6h-4V4c0-1.11-0.89-2-2-2h-4C8.89,2,8,2.89,8,4v2H4C2.89,6,2,6.89,2,8v11c0,1.11,0.89,2,2,2h16c1.11,0,2-0.89,2-2V8 C22,6.89,21.11,6,20,6z M10,4h4v2h-4V4z M20,19H4V8h16V19z"/></symbol>
+  <symbol id="i-school" viewBox="0 0 24 24"><path fill="currentColor" d="M5,13.18v4L12,21l7-3.82v-4L12,17L5,13.18z M12,3L1,9l11,6l9-4.91V17h2V9L12,3z"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><path fill="currentColor" d="M12,14c1.66,0,3-1.34,3-3V5c0-1.66-1.34-3-3-3S9,3.34,9,5v6C9,12.66,10.34,14,12,14z M17.3,11c0,3-2.54,5.1-5.3,5.1 S6.7,14,6.7,11H5c0,3.41,2.72,6.23,6,6.72V21h2v-3.28c3.28-0.48,6-3.3,6-6.72H17.3z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path fill="currentColor" d="M21,5c-1.11-0.35-2.33-0.5-3.5-0.5c-1.95,0-4.05,0.4-5.5,1.5c-1.45-1.1-3.55-1.5-5.5-1.5S2.45,4.9,1,6v14.65 c0,0.25,0.25,0.5,0.5,0.5c0.1,0,0.15-0.05,0.25-0.05C3.1,20.45,5.05,20,6.5,20c1.95,0,4.05,0.4,5.5,1.5c1.35-0.85,3.8-1.5,5.5-1.5 c1.65,0,3.35,0.3,4.75,1.05c0.1,0.05,0.15,0.05,0.25,0.05c0.25,0,0.5-0.25,0.5-0.5V6C22.4,5.55,21.75,5.25,21,5z M21,18.5 c-1.1-0.35-2.3-0.5-3.5-0.5c-1.7,0-4.15,0.65-5.5,1.5V8c1.35-0.85,3.8-1.5,5.5-1.5c1.2,0,2.4,0.15,3.5,0.5V18.5z"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><path fill="currentColor" d="M17,12h-5v5h5V12z M16,1v2H8V1H6v2H5C3.89,3,3.01,3.9,3.01,5L3,19c0,1.1,0.89,2,2,2h14c1.1,0,2-0.9,2-2V5 c0-1.1-0.9-2-2-2h-1V1H16z M19,19H5V8h14V19z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M10,16.5l6-4.5l-6-4.5V16.5z M12,2C6.48,2,2,6.48,2,12s4.48,10,10,10s10-4.48,10-10S17.52,2,12,2z M12,20 c-4.42,0-8-3.58-8-8s3.58-8,8-8s8,3.58,8,8S16.42,20,12,20z"/></symbol>
+  <symbol id="i-slides" viewBox="0 0 24 24"><path fill="currentColor" d="M21,2H7C6.45,2,6,2.45,6,3v14c0,0.55,0.45,1,1,1h14c0.55,0,1-0.45,1-1V3C22,2.45,21.55,2,21,2z M20,16H8V4h12V16z M3,6H1v14 c0,1.1,0.9,2,2,2h14v-2H3V6z M14.5,12L11,15.5V8.5L14.5,12z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M17,1H7C5.89,1,5,1.89,5,3v18c0,1.11,0.89,2,2,2h10c1.11,0,2-0.89,2-2V3C19,1.89,18.11,1,17,1z M17,19H7V5h10V19z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><path fill="currentColor" d="M12,2C6.48,2,2,6.48,2,12s4.48,10,10,10s10-4.48,10-10S17.52,2,12,2z M18.92,8h-2.95 c-0.32-1.25-0.78-2.45-1.38-3.56C16.43,5.07,17.86,6.36,18.92,8z M12,4.04c0.83,1.2,1.48,2.53,1.91,3.96h-3.82 C10.52,6.57,11.17,5.24,12,4.04z M4.26,14C4.1,13.36,4,12.69,4,12s0.1-1.36,0.26-2h3.38C7.55,10.66,7.5,11.32,7.5,12 s0.05,1.34,0.14,2H4.26z M5.08,16h2.95c0.32,1.25,0.78,2.45,1.38,3.56C7.57,18.93,6.14,17.64,5.08,16z M8.03,8H5.08 c1.06-1.64,2.49-2.93,4.33-3.56C8.81,5.55,8.35,6.75,8.03,8z M12,19.96c-0.83-1.2-1.48-2.53-1.91-3.96h3.82 C13.48,17.43,12.83,18.76,12,19.96z M14.34,14H9.66C9.56,13.34,9.5,12.68,9.5,12s0.06-1.35,0.16-2h4.68 c0.1,0.65,0.16,1.32,0.16,2S14.44,13.34,14.34,14z M14.59,19.56c0.6-1.11,1.06-2.31,1.38-3.56h2.95 C17.86,17.64,16.43,18.93,14.59,19.56z M16.36,14c0.09-0.66,0.14-1.32,0.14-2s-0.05-1.34-0.14-2h3.38 c0.16,0.64,0.26,1.31,0.26,2s-0.1,1.36-0.26,2H16.36z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><path fill="currentColor" d="M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0 c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2 c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1 S11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0 s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06 c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41 c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36 c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41c0.39,0.39,1.03,0.39,1.41,0 L7.05,18.36z"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27 C17.45,17.19,14.93,19,12,19c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9 c0-0.46-0.04-0.92-0.1-1.36c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4 C12.92,3.04,12.46,3,12,3z"/></symbol>
+</svg>
 
+<header class="site-header">
+  <nav class="main-nav" id="main-nav">
+    <div class="wrap nav-inner">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false">
+        <svg class="icon icon-sun"><use href="#i-sun"/></svg>
+        <svg class="icon icon-moon"><use href="#i-moon"/></svg>
+      </button>
+      <div class="nav-right">
+        <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-list">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Menu</span>
+        </button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#works" class="nav-link">Work Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#speakerat" class="nav-link">Speaker at</a></li>
+          <li><a href="#trainings" class="nav-link">Trainings</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
 
-        
-        <!-- GOOGLE FONTS -->
-        <link href='https://fonts.googleapis.com/css?family=Roboto:500,300,400' rel='stylesheet' type='text/css'>
-        
-        <!-- FRAMEWORK CSS -->
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.97.0/css/materialize.min.css">
-        <!--<link rel="stylesheet" href="css/lightbox.css">-->
-        
-        <!-- FONT ICONS -->
-        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+<main>
 
-        
-        <!-- ADDITIONAL CSS -->
-         <link rel="stylesheet" href="assets/css/timeline.css">
-         <link rel="stylesheet" href="assets/css/animate.css">
-         <link rel="stylesheet" href="assets/css/nav.css">
-         <link rel="stylesheet" href="assets/css/jquery.fancybox.css">
-        
-        <!--   COUSTOM CSS link  -->
-        <link rel="stylesheet" href="assets/css/style.css">
-        <link rel="stylesheet" href="assets/css/responsive.css">
-        
-        <!--   COLOUR  -->
-        <link rel="stylesheet" href="assets/css/grey.css" title="grey">
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="wrap">
+      <div class="intro reveal">
+        <img class="profile-pic" src="assets/profavatar.png" alt="Ibrahim Gharbi">
+        <div class="intro-content">
+          <h1>Ibrahim Gharbi</h1>
+          <p class="tagline">Developer Relations Engineer &middot; Mobile Software Architect &middot; Kotlin Multiplatform speaker</p>
+          <div class="actions">
+            <a href="cv_gharbi_ibrahim.pdf" class="btn btn-primary">Download CV</a>
+            <a href="mailto:brah.gharbi@gmail.com" class="btn btn-outline btn-mail">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M2 4h20v16H2V4zm2 2v.01L12 12l8-5.99V6H4zm16 2.24-7.42 5.56a1 1 0 0 1-1.16 0L4 8.24V18h16V8.24z"/></svg>
+              <span>brah.gharbi@gmail.com</span>
+            </a>
+          </div>
+          <div class="actions actions-social">
+            <a href="https://blog.gharbi.org" target="_blank" rel="noopener" class="btn btn-outline">
+              <svg class="icon icon-inline" viewBox="0 0 24 24"><use href="#i-globe"/></svg>Blog
+            </a>
+            <a href="https://twitter.com/__brah" target="_blank" rel="noopener" class="btn btn-outline">
+              <svg class="icon icon-inline" viewBox="0 0 24 24"><path fill="currentColor" d="M18.9,2H22l-7.6,8.7L23.3,22h-7l-5.5-7.2L4.5,22H1.4l8.1-9.3L1,2h7.2l5,6.6L18.9,2z M17.6,20h1.7L6.5,4H4.7L17.6,20z"/></svg>X
+            </a>
+            <a href="https://fr.linkedin.com/in/ibrahimgharbi" target="_blank" rel="noopener" class="btn btn-outline">
+              <svg class="icon icon-inline" viewBox="0 0 24 24"><path fill="currentColor" d="M19,3H5C3.9,3,3,3.9,3,5v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V5C21,3.9,20.1,3,19,3z M8.34,18.34H5.67V9.67h2.67V18.34z M7,8.53c-0.86,0-1.55-0.7-1.55-1.55c0-0.86,0.7-1.55,1.55-1.55s1.55,0.7,1.55,1.55C8.56,7.84,7.86,8.53,7,8.53z M18.34,18.34h-2.67v-4.42c0-1.06-0.02-2.42-1.47-2.42c-1.47,0-1.7,1.15-1.7,2.34v4.5h-2.67V9.67h2.56v1.17h0.04c0.36-0.68,1.23-1.4,2.54-1.4c2.72,0,3.22,1.79,3.22,4.11V18.34z"/></svg>LinkedIn
+            </a>
+            <a href="https://gitlab.com/brah" target="_blank" rel="noopener" class="btn btn-outline">
+              <svg class="icon icon-inline" viewBox="0 0 24 24"><path fill="currentColor" d="M12,21.42l3.68-11.32H8.32L12,21.42z M4.42,10.1L2.13,17.1c-0.21,0.64,0.02,1.34,0.56,1.74l9.31,6.76L4.42,10.1z M4.42,10.1h4.83L7.11,3.3C6.98,2.93,6.45,2.93,6.32,3.3L4.42,10.1z M19.58,10.1l2.29,7c0.21,0.64-0.02,1.34-0.56,1.74l-9.31,6.76L19.58,10.1z M19.58,10.1h-4.83l2.14-6.8c0.13-0.37,0.66-0.37,0.79,0L19.58,10.1z"/></svg>GitLab
+            </a>
+            <a href="https://github.com/gbrah" target="_blank" rel="noopener" class="btn btn-outline">
+              <svg class="icon icon-inline" viewBox="0 0 24 24"><path fill="currentColor" d="M12,2C6.48,2,2,6.58,2,12.26c0,4.55,2.87,8.41,6.84,9.77c0.5,0.09,0.68-0.22,0.68-0.5c0-0.24-0.01-1.04-0.01-1.89 c-2.78,0.61-3.37-1.21-3.37-1.21c-0.46-1.19-1.11-1.51-1.11-1.51c-0.91-0.63,0.07-0.62,0.07-0.62c1,0.07,1.53,1.05,1.53,1.05 c0.89,1.56,2.34,1.11,2.91,0.85c0.09-0.66,0.35-1.11,0.63-1.37c-2.22-0.26-4.56-1.13-4.56-5.02c0-1.11,0.38-2.02,1.02-2.73 c-0.1-0.26-0.44-1.29,0.1-2.69c0,0,0.83-0.27,2.72,1.04c0.79-0.22,1.63-0.34,2.47-0.34c0.84,0,1.68,0.12,2.47,0.34 c1.89-1.3,2.72-1.04,2.72-1.04c0.54,1.4,0.2,2.43,0.1,2.69c0.63,0.71,1.02,1.62,1.02,2.73c0,3.9-2.34,4.76-4.57,5.01 c0.36,0.32,0.68,0.94,0.68,1.9c0,1.37-0.01,2.48-0.01,2.82c0,0.27,0.18,0.59,0.69,0.49C19.14,20.66,22,16.81,22,12.26 C22,6.58,17.52,2,12,2z"/></svg>GitHub
+            </a>
+            <a href="https://medium.com/@brah.gharbi" target="_blank" rel="noopener" class="btn btn-outline">
+              <svg class="icon icon-inline" viewBox="0 0 24 24"><path fill="currentColor" d="M3,4h6.5l4.5,10L18.5,4H21v16h-2.5V8.5L14,19h-2L7.5,8.5V20H5V6.5L3,4z"/></svg>Medium
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-        <!-- SCRIPTS -->
-        <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js'></script>
-        <script src='https://cdnjs.cloudflare.com/ajax/libs/materialize/0.95.3/js/materialize.min.js'></script>
-        <script src="https://cdn.jsdelivr.net/jquery.mixitup/latest/jquery.mixitup.min.js"></script>  
-        <script src="assets/js/masonry.pkgd.js"></script>
-        <script src="assets/js/jquery.fancybox.pack.js"></script>
-        <script src="assets/js/validator.min.js"></script>
-        <script src="assets/js/jquery.nav.js"></script>
-        <script src="assets/js/modernizr.js"></script>
-        <script src="assets/js/jquery.sticky.js"></script>
-        <script src="assets/js/wow.min.js"></script>
-        <script src="assets/js/init.js"></script>
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="wrap">
+      <h2 class="section-title reveal"><svg class="icon"><use href="#i-settings"/></svg>Skills</h2>
+      <div class="card skills-card reveal">
 
+        <div class="tabs" role="tablist">
+          <button class="tab active" type="button" role="tab" aria-selected="true" data-tab="agentic">Agentic AI<span class="tab-badge">New</span></button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-tab="devrel">DevRel</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-tab="mobile">Mobile / IoT</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-tab="devops">DevOps</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-tab="soft">Soft skills</button>
+        </div>
 
-    </head>
-    <br>
-        <!-- =========================================
-                           HEADER TOP   
-        ==========================================-->
-        <header id="header-top"> <!--Start: "Header Area"-->
-            <div class="container">
-                <div class="row">
-                    <div class="top-contact col m12 s12 right">
-                        <span><i class="fa fa-envelope"></i> <a href="mailto:brah.gharbi@gmail.com">brah.gharbi@gmail.com</a></span>
-                    </div>  
-                </div>
+        <div class="tab-panel" data-panel="agentic" role="tabpanel">
+          <div class="skill">
+            <div class="skill-head"><span>LLM prompting &amp; code assistants: GitHub Copilot, Claude Code, agentic CLIs, MCP clients</span><span class="skill-pct">60%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:60%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>RAG &amp; GenAI app building: LangChain, llama-index, embeddings</span><span class="skill-pct">50%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:50%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Agentic orchestration: LangChain agents, multi-agent systems, MCP servers (FastMCP)</span><span class="skill-pct">45%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:45%"></div></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-panel="mobile" role="tabpanel" hidden>
+          <div class="skill">
+            <div class="skill-head"><span>Android development: Kotlin, Android SDK/NDK, Android architecture pattern, Compose</span><span class="skill-pct">85%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:85%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Cross-Platform: Flutter, Kotlin Multiplatform</span><span class="skill-pct">70%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:70%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>iOS development: Swift, SwiftUI, ObjectiveC, UIKit</span><span class="skill-pct">60%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:60%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>IoT, Wearables development: WearOS, WatchKit, VisionOS</span><span class="skill-pct">40%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:40%"></div></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-panel="devops" role="tabpanel" hidden>
+          <div class="skill">
+            <div class="skill-head"><span>CI/CD: GitHub Actions, GitLabCI</span><span class="skill-pct">60%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:60%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>PaaS infra for mobile: VCenter, Kubernetes</span><span class="skill-pct">60%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:60%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Cloud: AWS, GCP</span><span class="skill-pct">60%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:60%"></div></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-panel="devrel" role="tabpanel" hidden>
+          <div class="skill">
+            <div class="skill-head"><span>Communication, Animation: International speaker (see <a href="#speakerat">talks list</a>), ex-<a href="https://devfest.gdglille.org/" target="_blank" rel="noopener">GDG Lille</a> member, technical event co-organizer (<a href="https://twitter.com/TeXWL" target="_blank" rel="noopener">Techforum</a>)</span><span class="skill-pct">85%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:85%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Trainer: <a href="http://www.isen.fr/campus/ecole-ingenieurs-lille/" target="_blank" rel="noopener">ISEN</a> / <a href="http://www.efficom-lille.fr/" target="_blank" rel="noopener">EFFICOM</a></span><span class="skill-pct">85%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:85%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Mobile development &amp; design consultant</span><span class="skill-pct">75%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:75%"></div></div>
+          </div>
+        </div>
+
+        <div class="tab-panel" data-panel="soft" role="tabpanel" hidden>
+          <div class="skill">
+            <div class="skill-head"><span>Agile methodology (Scrum)</span><span class="skill-pct">60%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:60%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Team Management (3 years with 12 collaborators)</span><span class="skill-pct">60%</span></div>
+            <div class="bar"><div class="bar-fill" style="--pct:60%"></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK EXPERIENCE -->
+  <section id="works" class="section">
+    <div class="wrap">
+      <h2 class="section-title reveal"><svg class="icon"><use href="#i-work"/></svg>Work Experience</h2>
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <div class="tl-marker"><span class="tl-dot"></span></div>
+          <div class="tl-card">
+            <p class="tl-date">August 2022 - Today</p>
+            <h3>Developer Relations Engineer</h3>
+            <p class="tl-sub">Tech at Worldline - Web, UX &amp; Mobile · Lille, FR</p>
+            
+            <div class="tl-body"><p><b>Mobile software architect @ Developer Relations Engineering team</b></p>
+            <ul>
+              <li>Speaker at Voxxed Days Bucharest 2025, Warsaw IT Days 2025, DroidKaigi 2024, DevFest Istanbul 2024, JNation 2023, Devoxx FR 2023... Full list of talks and workshops available <a href="#speakerat">here</a>.</li>
+              <li>Trainer with 2 new content created in 2023/2024: Kotlin / Kotlin Multiplatform, GenAI for developers.</li>
+              <li>Post writer on the company blog blog.worldline.tech (3 articles in 2024).</li>
+              <li>Community co-manager of the YouTube developer channel @TechAtWorldline (since August 2023: ~50 videos / 1k subscribers / 50k views).</li>
+              <li>Managing company sponsorship on several events (KotlinConf 2024 &amp; 2025, DevFest Lille 2025, CloudNord 2024...) with booth and content creation.</li>
+            </ul>
+            <p><b>Co-organizer of Worldline technical internal event (Techforum)</b></p>
+            <ul>
+              <li>5 countries (UK, France, India, Spain, Sweden).</li>
+              <li>More than 3k attendees / 102 speakers (onsite and remote).</li>
+              <li>Dedicated services (worldline.tech): event apps / replay / CFP platform / virtual hall...</li>
+              <li>Major IT companies as sponsors (Google, Amazon, Thales, Red Hat...).</li>
+            </ul>
+            <p>My 2024 Techforum main challenges were to:</p>
+            <ul>
+              <li>Move to GCloud the infrastructure with IaC (Terraform), Compute Engine, Cloud Run, PostgreSQL, Quarkus, Arrow, Node, Vue, Websockets...</li>
+              <li>Upgrade authentication of the apps with EntraID as new identity provider (BFF pattern with OAuth2-proxy).</li>
+              <li>Create and maintain the Kotlin Multiplatform (KMP) mobile app with Compose, Ktor, SQLDelight, Coil...</li>
+              <li>Coordinate the AV provider for streaming and recording the conferences by architecturing the rooms recording system (NDI), deploying a dedicated VLAN, recruiting &amp; training local operators.</li>
+              <li>Create mood teams to liven up the event and make it more fun (photobooth, GenAI challenge, hardware corner...).</li>
+            </ul>
             </div>
-            <!-- =========================================
-                           NAVIGATION   
-            ==========================================-->
-            <div id="header-bottom" class="z-depth-1"> <!--Start: "Header Area"-->
-                <div id="sticky-nav">
-                    <div class="container">
-                        <div class="row">
-                            <nav class="nav-wrap"> 
-                                <ul class="hide-on-med-and-down group"   id="example-one">
-                                    <li><a href="#about">About</a></li>                                
-                                    <li><a href="#skills">Skills</a></li>                                
-                                    <li><a href="#works">Works</a></li>                                                          
-                                    <li><a href="#education">Education</a></li>
-                                    <li><a href="#speakerat">Speaker at</a></li>        
-                                    <li><a href="#trainings">Trainings</a></li>    
-                                </ul>
-                                <ul class="side-nav" id="slide-out">
-                                    <li><a href="#" class="active">Home</a></li>
-                                    <li><a href="#about">About</a></li>                                
-                                    <li><a href="#skills">Skills</a></li>                                
-                                    <li><a href="#works">Works</a></li>                                                              
-                                    <li><a href="#education">Education</a></li>
-                                    <li><a href="#speakerat">Speaker at</a></li>        
-                                    <li><a href="#trainings">Trainings</a></li>    
-                                </ul>
-                                <a href="#" data-activates="slide-out" class="button-collapse"><i class="mdi-navigation-menu"></i></a>
-                            </nav>
-                        </div>
-                    </div>
-                </div>
+            <button class="tl-toggle" type="button" aria-expanded="false">
+              <span class="tl-toggle-more">Show details</span>
+              <span class="tl-toggle-less">Hide details</span>
+            </button>
+          
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-marker"><span class="tl-dot"></span></div>
+          <div class="tl-card">
+            <p class="tl-date">Feb 2020 - July 2022</p>
+            <h3>Engineering Manager</h3>
+            <p class="tl-sub">Worldline, Microsoft/Linux DevOps competence center · Lille, FR</p>
+            
+            <div class="tl-body"><p><b>Agility and PaaS deployment move (GitLab/Terraform/Puppet)</b></p>
+            <ul>
+              <li>Direct management of 12 people (FR, NL, BE, GE, PO).</li>
+              <li>Coaching of a junior manager responsible for 6 collaborators (FR/AR).</li>
+            </ul>
+            <p><b>Linux DevOps team (20k servers) - 2021 milestones</b></p>
+            <ul>
+              <li>Orchestration: support deployment of complex applications with advanced deployment strategies.</li>
+              <li>Enable deployments on Kubernetes based cloud platforms.</li>
+              <li>New software use cases with Ansible as standard (in addition to Puppet).</li>
+              <li>2FA authentication upgrade (Red Hat SSO).</li>
+            </ul>
+            <p><b>MS Windows team (3k servers) - 2021 milestones</b></p>
+            <ul>
+              <li>Thorough review of the security architecture (McAfee to Defender, SCOM based monitoring).</li>
+              <li>Auditability improved on PCI environments (PowerBI based).</li>
+              <li>Vulnerability management (rationalization of Microsoft Tuesday patching, SCCM based).</li>
+              <li>Improve Windows servers integration (Configuration Management Database).</li>
+            </ul>
+            <p><b>Budget owner of service licensing and maintenance (2M€) (Atlassian, GitLab…)</b></p>
             </div>
-        </header> 
+            <button class="tl-toggle" type="button" aria-expanded="false">
+              <span class="tl-toggle-more">Show details</span>
+              <span class="tl-toggle-less">Hide details</span>
+            </button>
+          
+          </div>
+        </div>
 
-        
-        <!-- =========================================
-                        ABOUT   
-        ==========================================-->
-        <section id="about">
-            <div class="container">
-                <div class="row">
-                    <div class="intro z-depth-1 col m12">
-                        <div class="col m12 s12">
-                            <div class="profile-pic wow  a1"  >
-                                <img src="assets/images/profavatar.png" alt="">
-                            </div>
-                        </div>
-                        <div class="col m12 s12 co-centered wow  a2" >
-                            <div class="intro-content">
-                                <h2>Ibrahim Gharbi</h2>
-                                <a href="cv_gharbi_ibrahim.pdf" class="btn  ">Download</a>
-                                <a href="mailto:brah.gharbi@gmail.com" class="btn btn-success ">Contact</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="interests  col s12 m12 l12 wow " >
-                        <div class="row">
-                            <ul class="z-depth-1"> 
-                                <li><a href="https://blog.gharbi.org"><i class="fa fa-chrome  col m2 s6"  ></i></a></li>
-                                <li><a href="https://twitter.com/__brah"><i class="fa fa-twitter  col m2 s6"  ></i></a></li>   
-                                <li><a href="https://fr.linkedin.com/in/ibrahimgharbi"><i  class="fa fa-linkedin  col m2 s6" ></i></a></li>
-                                <li><a href="https://gitlab.com/brah"><i class="fa fa-gitlab  col m2 s6"  ></i></a></li>
-                                <li><a href="https://github.com/gbrah"><i class="fa fa-github  col m2 s6"  ></i></a></li>
-                                <li><a href="https://medium.com/@brah.gharbi"><i class="fa fa-medium  col m2 s6"  ></i></a></li>
-                            </ul> 
-                        </div>
-                    </div>  
-                </div>
+        <div class="tl-item reveal">
+          <div class="tl-marker"><span class="tl-dot"></span></div>
+          <div class="tl-card">
+            <p class="tl-date">May 2016 - Feb 2020 (4 years)</p>
+            <h3><svg class="icon icon-inline"><use href="#i-phone"/></svg>Mobile Staff Engineer</h3>
+            <p class="tl-sub"><a href="http://worldline.com" target="_blank" rel="noopener">Worldline</a>, global support &amp; expert community · Lille, FR</p>
+            
+            <div class="tl-body"><p><b>Android, iOS, cross-platform expertise</b></p>
+            <ul>
+              <li>Presales (app &amp; evolutions costing, proof of concepts).</li>
+              <li>Consultant, mobile project technical scope.</li>
+            </ul>
+            <p><b>Product owner of mobile DevSecOps on-premise platform</b></p>
+            <ul>
+              <li>3000 mobile projects hosted.</li>
+              <li>CI/CD, quality reporting, tests &amp; store distribution (GitLabCI, Docker, ESXi macOS).</li>
+              <li>Management of 3 people (France/India/Armenia).</li>
+              <li>Agile SCRUM methodology.</li>
+            </ul>
+            <p><b>Mobile community animation</b></p>
+            <ul>
+              <li>~150 mobile developers worldwide (UK/Spain/France/India).</li>
+              <li>Social network space management.</li>
+              <li>Bimonthly meetups with external guests (Facebook, Google, Netflix engineers...).</li>
+              <li>Company blog article writer &amp; conference speaker.</li>
+            </ul>
+            <p><b>Full organization of an innovation tour at Silicon Valley for 10 company experts (100k budget).</b></p>
+            <p><b>Member of the Atos expert community.</b></p>
             </div>
-        </section>
+            <button class="tl-toggle" type="button" aria-expanded="false">
+              <span class="tl-toggle-more">Show details</span>
+              <span class="tl-toggle-less">Hide details</span>
+            </button>
+          
+          </div>
+        </div>
 
-
-
-        <!-- =========================================
-                           SKILLS   
-        ==========================================-->
-        <section id="skills">
-            <div class="container">
-                <div class="row">
-                    <div class="section-title wow  a1" >
-                        <h2> <i class="fa fa-gears"></i>Skills</h2>
-                    </div>
-                    <div class="skill-line z-depth-1">
-                        <div class="row">
-                            <div class="col m6 s12">
-                                <div class="col m2 skill-icon">
-                                    <i class="fa fa-calendar-o"></i>
-                                </div>
-                                <div class="skill-bar col m10 wow  a1"  >
-                                    <h3>Technical skills </h3>
-
-                                    <span>Android development : Kotlin, Android SDK/NDK, Android architecture pattern, Compose</span>                                    
-                                    <div class="progress">
-                                        <div class="determinate"> 85% </div>
-                                    </div>
-
-                                    <span>Cross-Platform : Flutter, Kotlin Multiplatform </span>
-                                    <div class="progress">
-                                        <div class="determinate">70%</div>
-                                    </div>
-
-                                    <span>iOS development : Swift, SwiftUI, ObjectiveC, UIKit</span>
-                                    <div class="progress">
-                                        <div class="determinate"> 60%</div>
-                                    </div>
-
-                                    <span>DevOps skills : CI/CD (Github actions, GitlabCI), PaaS infra for mobile (VCenter/Kubernetes), Cloud (AWS/GCP)</span>
-                                    <div class="progress">
-                                        <div class="determinate">60%</div>
-                                    </div>
-    
-                                    <span>IoT, Wearables development : WearOS, WatchKit, VisionOS </span>                                    
-                                    <div class="progress">
-                                        <div class="determinate"> 40% </div>
-                                    </div>
-
-                                </div>
-                            </div>
-                            <div class="col m6 s12">
-                                <div class="col m2 skill-icon">
-                                    <i class="fa fa-calendar-o"></i>
-                                </div>
-                                <div class="skill-bar col m10 wow  a2" >
-                                    <h3>Professional skills </h3>
-
-                                    <span>Communication,Animation : International speaker (see talks list <a href="#speakerat">here</a>), ex-<a href="https://devfest.gdglille.org/">GDG</a> Lille member,  technical event co-organizer (<a href="https://twitter.com/TeXWL">Techforum</a>)</span>                                    
-                                    <div class="progress">
-                                        <div class="determinate"> 85% </div>
-                                    </div>
-
-                                    <span>Trainer : <a href="http://www.isen.fr/campus/ecole-ingenieurs-lille/">ISEN</a> / <a href="http://www.efficom-lille.fr/">EFFICOM</a></span>
-                                    <div class="progress">
-                                        <div class="determinate">85%</div>
-                                    </div>
-
-                                    <span>Mobile development & design consultant</span>
-                                    <div class="progress">
-                                        <div class="determinate">75%</div>
-                                    </div>
-
-                                    <span>Agile methodology (Scrum)</span>
-                                    <div class="progress">
-                                        <div class="determinate"> 60%</div>
-                                    </div>
-
-                                    <span>Team Management (3 years with 12 collaborators) </span>
-                                    <div class="progress">
-                                        <div class="determinate"> 60%</div>
-                                    </div>
-
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <div class="tl-item reveal">
+          <div class="tl-marker"><span class="tl-dot"></span></div>
+          <div class="tl-card">
+            <p class="tl-date">Jun 2013 - Apr 2016 (3 years)</p>
+            <h3>Mobile Software Architect</h3>
+            <p class="tl-sub">Worldline, Merchant services · Lille, FR</p>
+            
+            <div class="tl-body"><p><b>Experience in transactional banking and distribution (m-payment)</b></p>
+            <ul>
+              <li>Security (one-time password, session token, encryption, certificate management, smartphone strong authentication solution in connected mode).</li>
+              <li>P2P payment, payment wallet, contactless payment (NFC).</li>
+              <li>Budget management (summary graphics).</li>
+              <li>Product catalog (multi-level cache).</li>
+              <li>Purchase tunnel.</li>
+            </ul>
+            <p><b>Mobility referent within client workshops, implementation of multi-terminal mobile architectures (smartphone &amp; tablets)</b></p>
+            <ul>
+              <li>Technical management of projects, training of employees in mobile CI/CD (distribution, quality, performance audit).</li>
+              <li>Pre-sales (application costing, evolution, feasibility demonstration, consulting and support for the mobility of customers and other business units).</li>
+            </ul>
+            <p><b>App references</b></p>
+            <ul>
+              <li><a href="http://www.coursesu.com/applicationCoursesU" target="_blank" rel="noopener">CoursesU.com (Système U)</a></li>
+              <li><a href="https://mailiz.mssante.fr/aide?type=application_mobile_telecharger" target="_blank" rel="noopener">MSSanté (ASIP santé)</a></li>
+              <li>McDonald's</li>
+              <li>McCafé</li>
+            </ul>
             </div>
-        </section>
+            <button class="tl-toggle" type="button" aria-expanded="false">
+              <span class="tl-toggle-more">Show details</span>
+              <span class="tl-toggle-less">Hide details</span>
+            </button>
+          
+          </div>
+        </div>
 
-        <!-- ========================================
-                WORKS EXPERIENCE  
-        ==========================================-->
-        <section id="works">
-            <div class="container">
-                <div class="row">
-                    <div class="section-title">
-                        <h2> <i class="fa fa-suitcase"> </i>Work Experience</h2>
-                    </div>
-                    <div id="cd-timeline" class="cd-container">
-
-                        <div class="cd-timeline-block wow  a1" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>August 2022 - Today</p>
-                				<h2>Developer Relations Engineer</h2>
-                				<span>Tech at Worldline - Web, UX & Mobile<p>Lille, FR</p></span>
-
-                                <b>Mobile software architect @ Developper Relation Engineering team</b><br>
-                                o Speaker at Voxxed Days Bucharest 2025 🇷🇴, Warsaw IT Days 2025 🇵🇱,  DoidKaigi 2024 🇯🇵, DevFest Istanbul  2024 🇹🇷, JNation 2023 🇵🇹, Devoxx FR 2023 🇫🇷...  The full list of my talks and workshops is available at <a href="https://cv.gharbi.org/#speakerat">here</a><br>
-                                o Trainer with 2 new content created in 2023/2024 : Kotlin / Kotlin multiplatform, genAI for developers.<br>
-                                o Post writer on the company blog blog.worldline.tech (3 articles in 2024)<br>
-                                o Community co-manager of the Youtube developer channel @TechAtWorldline (since August 2023 :  ~50 videos / 1k subscribers/ 50k views​)<br>
-                                o Managing company sponsorship on several events (KotlinConf 2024 & 2025, DevFest Lille 2025, CloudNord 2024...) with booth and content creation.<br><br></brW>
-
-
-                                <b>Co-organizer of Worldline technical internal event (Techforum)</b><br>
-                                o 5 countries (UK, France, India, Spain, Sweden)<br>
-                                o More than 3k attendees / 102 speakers (onSite and remote)<br>
-                                o Dedicated services (worldline.tech) : Event apps / replay / CFP platform / Virtual hall ...<br>
-                                o Major IT companies as sponsors (Google, Amazon, Thales, Redhat...).<br><br>
-                                
-                                My 2024 techforum main challenges were to :<br>
-                                o Move to GCloud the infrastructure with IaC (Terraform), ComputeEngine, CloudRun, PostgreSQL, Quarkus, Arrow, Node, Vue, Websockets...<br>
-                                o Upgrade authentication of the apps with EntraID as new identity provider (BFF pattern with Oauth2-proxy)<br>
-                                o Create and maintain the Kotlin Multiplatform (KMP) mobile app with Compose, Ktor, SQLDelight, Coil...<br>
-                                o Coordinate the AV provider for streaming and recording the conferences by architecturing the rooms recording system (NDI), deploying a dedicated VLAN , recruting & train local operators<br>
-                                o Create mood teams to liven up the event and make it more fun (Photobooth, genAI challenge, hardware corner...)<br>
-
-
-                			</div>
-                        </div>
-
-                        <div class="cd-timeline-block wow  a1" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>Feb 2020 - July 2022</p>
-                				<h2>ENGINEERING MANAGER</h2>
-                				<span>Worldline, Microsoft/Linux DevOps competence center<p>Lille, FR</p></span>
-                                <b>Agility and PaaS deployment move (Gitlab/Terraform/Puppet)</b><br>
-                                o Direct management of 12 people (FR,NL,BE,GE,PO)<br>
-                                o Coaching of a junior manager responsible of 6 collaborators (FR/AR)<br><br>
-
-                                <b>Linux DevOps team (20k servers) - 2021 milestones</b><br>
-                                o Orchestration: Support deployment of complex applications with advanced deployment strategies<br>
-                                o Enable Deployments on Kubernetes based cloud platforms<br>
-                                o New software use cases with ANSIBLE as standard (in addition to Puppet)<br>
-                                o 2FA Authentication upgrade (RedHat SSO)<br><br>
-
-                                <b>MS Windows team (3k servers) - 2021 milestones</b><br>
-                                o Thorough review of the security architecture (McAfee to Defender, SCOM based monitoring)<br>
-                                o Auditability improved on PCI environnements ( PowerBI based)<br>
-                                o Vulnerability management (Rationalization of Microsoft Tuesday patching SCCM based)<br>
-                                o Improve Windows servers integration (Configuration Management Database)<br><br>
-
-                                <b>Budget owner of service licensing and maintenance (2M€) (Atlassian, Gitlab…)</b>
-                			</div>
-                        </div>
-
-
-                		<div class="cd-timeline-block wow  a1" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>May 2016 - Feb 2020 (4 years)</p>
-                				<h2>📱 MOBILE STAFF ENGINEER</h2>
-                				<span><a href="http://worldline.com">Worldline</a>,global support & expert community <p>Lille, FR</p></span>
-                				
-                                <b>Android, iOS, cross-platform expertise</b><br>
-                                    o Presales (App & Evolutions costing, proof of concepts)<br>
-                                    o Consultant, mobile project technical scope<br><br>
-
-                                <b>Product owner of mobile DevSecOps on-premise platform</b><br>      
-                                    o 3000 mobile projects hosted<br> 
-                                    o CI/CD, quality reporting, tests & store distribution. (GitlabCI, Docker, ESXi macOS)<br> 
-                                    o Management of 3 people (France/India/Armenia)<br>
-                                    o Agile SCRUM methodology<br><br>
-
-                                <b>Mobile community animation</b><br>
-                                    o ~150 mobile developers worldwide (UK/Spain/France/India)<br>
-                                    o Social network space management<br>
-                                    o Bimonthly meetups with external guests (Facebook, Google, Netflix engineers...)<br>
-                                    o Company blog article writer & conference speaker<br><br>
-                                    <b>Full Organization of an innovation tour at the Silicon Valley for 10 company experts (100k budget)</b><br><br>
-                                <b>Member of the Atos expert community</b>
-                			</div> 
-                        </div> 
-                        
-                		<div class="cd-timeline-block wow  a1">
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>Jun 2013 - Apr 2016 (3 years)</p>
-                				<h2>MOBILE SOFTWARE ARCHITECT</h2>
-                				<span>Worldline, Merchant services<p>Lille, FR</p></span>
-                                <b>Experience in transactional banking and distribution (m-payment)</b><br>
-                                    o Security (One Time Password, session token, encryption, certificate management, smartphone strong authentication solution in connected mode)<br>                              
-                                    o P2P payment, payment wallet, contactless payment (NFC)<br>
-                                    o Budget management (summary graphics)<br>
-                                    o Product catalog (multi-level cache)<br>
-                                    o Purchase tunnel<br><br><br>
-                                <b>Mobility referent within client workshops, implementation of multi-terminal mobile architectures (Smartphone & tablets)</b><br>
-                                    o Technical management of projects, training of employees in mobile CI/CD (distribution, quality, performance audit)<br>
-                                    o Pre-sales (application costing, evolution, feasibility demonstration, consulting and support for the mobility of customers and other business units).<br><br>
-
-                                <b>App references</b><br>
-                                    o <a href="http://www.coursesu.com/applicationCoursesU">CoursesU.com (SystèmeU)</a><br>
-                                    o <a href="https://mailiz.mssante.fr/aide?type=application_mobile_telecharger">MSSanté (ASIP santé)</a><br>
-                                    o McDonalds<br>
-                                    o McCafé<br>
-                            </div>
-                		</div>
-                
-                		<div class="cd-timeline-block wow  a1" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>Jul 2011 - Jun 2013 (2 years)</p>
-                				<h2>LEAD ANDROID DEVELOPER</h2>
-                				<span>Worldline, , Bank, Finance & Insurance<p>Lyon, FR</p></span>
-                                <b>Specification and development of mobile applications, Android expertise, operation of services in production</b><br/>
-                                o NDK and SDK development for Android, iOS, Blackberry 5-6-7, hybrid applications (Cordova), JavaEE<br/><br/>
-                                <b>App references</b><br>
-                                    <a href="https://particuliers.societegenerale.fr/essentiel_quotidien/banque_distance/services_mobiles.html">o L'Appli (Société Générale)</a><br> 
-                                    <a href="https://particuliers.societegenerale.fr/essentiel_quotidien/paylib.html"> o Paylib (Société Général)</a><br> 
-                                    <a href="https://www.labanquepostale.fr/particulier/produits/quotidien/paylib.avantages.html"> o Paylib (La Banque Postale),</a><br>
-                                     o Mes Transferts (BNP)
-                			</div> 
-                        </div> 
-                        
-                		<div class="cd-timeline-block wow a1" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>May 2010 - Oct 2010 (6 month)</p>
-                				<h2>Intern as mobile Developer</h2>
-                				<span>Worldline, Bank Finance & Insurance<p>Lyon, FR</p></span>
-                                <b>Creation of a mobile transactional service for a banking organization</b></br>
-                                o Functional study of the service<br>
-                                o Realization of the application.
-                			</div> 
-                		</div> 
-
-	                    <div class="cd-timeline-block wow  a1" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>Feb 2009 - Jul 2009 (6 month)</p>
-                				<h2>Intern as Web Developer</h2>
-                				<span>Orange, Internet services IT Operations and maintenance<p>Lyon, FR</p></span>
-                                <b>Industrialization of daily quality of service reports for Orange France DNS platforms</b><br>
-                                    o Technical follow-up of the project<br>
-                                    o Design of the application<br>
-                                    o Development of the application
-                			</div>
-                        </div>
-
-                            <div class="cd-timeline-block wow  a1" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>Feb 2008 - Jul 2008 (6 month)</p>
-                				<h2>Intern as Web Developer</h2>
-                				<span>EOLAS, groupe Business & Decision<p>Grenoble, FR</p></span>
-                                <b>Redesign of the MyEolas intranet ;Interface for the administration and use of the customer base, management of the company's life and invoicing</b><br>
-                                    o Training on the Orange network topology<br>
-                                    o Extraction of QOS metrics (Perl, Shell, Unix)<br>
-                                    o Creation of an interface to generate and consult operational and application reports (HTML5, CSS3, Zend Framework).
-                			</div>
-                        </div>
-                        
-                	</div> 
-                </div>
+        <div class="tl-item reveal">
+          <div class="tl-marker"><span class="tl-dot"></span></div>
+          <div class="tl-card">
+            <p class="tl-date">Jul 2011 - Jun 2013 (2 years)</p>
+            <h3>Lead Android Developer</h3>
+            <p class="tl-sub">Worldline, Bank, Finance &amp; Insurance · Lyon, FR</p>
+            
+            <div class="tl-body"><p><b>Specification and development of mobile applications, Android expertise, operation of services in production</b></p>
+            <ul>
+              <li>NDK and SDK development for Android, iOS, Blackberry 5-6-7, hybrid applications (Cordova), JavaEE.</li>
+            </ul>
+            <p><b>App references</b></p>
+            <ul>
+              <li><a href="https://particuliers.societegenerale.fr/essentiel_quotidien/banque_distance/services_mobiles.html" target="_blank" rel="noopener">L'Appli (Société Générale)</a></li>
+              <li><a href="https://particuliers.societegenerale.fr/essentiel_quotidien/paylib.html" target="_blank" rel="noopener">Paylib (Société Générale)</a></li>
+              <li><a href="https://www.labanquepostale.fr/particulier/produits/quotidien/paylib.avantages.html" target="_blank" rel="noopener">Paylib (La Banque Postale)</a></li>
+              <li>Mes Transferts (BNP)</li>
+            </ul>
             </div>
-        </section>
-        
-      
-        <!-- =========================================
-                EDUCATION  
-        ==========================================-->
-        <section id="education">
-            <div class="container">
-                <div class="row">
-                    <div class="section-title wow  a1" >
-                        <h2> <i class="fa fa-graduation-cap"></i>Education</h2>
-                    </div>
-                    <div class="cd-container" id="ed-timeline">
-                        
-                        <div class="cd-timeline-block wow  a3" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>2020</p> 
-                				<a href="https://www.insa-lyon.fr/"><h2>HEC Paris</h2></a>
-                				<span>HEC/Worldline executive education <p>Paris, FR</p></span>
-                			</div> 
-                		</div> 
+            <button class="tl-toggle" type="button" aria-expanded="false">
+              <span class="tl-toggle-more">Show details</span>
+              <span class="tl-toggle-less">Hide details</span>
+            </button>
+          
+          </div>
+        </div>
 
-                        <div class="cd-timeline-block wow  a3" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>From 2008-2011</p> 
-                				<a href="https://www.insa-lyon.fr/"><h2>Institut National des Sciences Appliquées (INSA)</h2></a>
-                				<span>Engineering degree, Telecommunications Services and Uses Department<p>Lyon, FR</p></span>
-                			</div> 
-                		</div> 
-
-                		<div class="cd-timeline-block wow  a2" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>2010-2011 (6 month)</p> 
-                				<a href="http://cs.aalto.fi/en/"><h2>Aalto University School of Science</h2></a>
-                				<span>Department Of Computer Science and Engineering (Academic Exchange) <p>Helsinki, FI</p></span>
-                                o Embedded system project: creation of a remote controlled car with cruise control<br>
-                                o Realization of a powerpoint distributed on Meego OS and Android<br>
-                                o R&D: participation to the porting of the Host Identity network protocol on Android.
-                			</div> 
-                        </div> 
-                        
-                		<div class="cd-timeline-block wow  a4" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-			                    <p>From 2006 to 2008 (2 Years)</p> 
-								<a href="https://iut1.univ-grenoble-alpes.fr/"><h2>Université Grenoble Alpes</h2></a>
-                				<span>University Diploma in Technology (DUT), Network & telecommunication (GTR)<p>Grenoble, FR</p></span>
-                			</div> 
-                        </div>
-                         
-                         <div class="cd-timeline-block wow  a4" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-			                    <p>2006</p> 
-								<a href="https://www.saintadrien-lasalle.fr/"><h2>Saint Adrien La Salle</h2></a>
-                				<span>Scientific Baccalaureate<p>Lille, FR</p></span>
-                			</div> 
-                        </div>
-                    </div>
-                </div>
+        <div class="tl-item reveal">
+          <div class="tl-marker"><span class="tl-dot"></span></div>
+          <div class="tl-card">
+            <p class="tl-date">May 2010 - Oct 2010 (6 months)</p>
+            <h3>Intern as Mobile Developer</h3>
+            <p class="tl-sub">Worldline, Bank Finance &amp; Insurance · Lyon, FR</p>
+            
+            <div class="tl-body"><p><b>Creation of a mobile transactional service for a banking organization</b></p>
+            <ul>
+              <li>Functional study of the service.</li>
+              <li>Realization of the application.</li>
+            </ul>
             </div>
-        </section>
-       </br>
+            <button class="tl-toggle" type="button" aria-expanded="false">
+              <span class="tl-toggle-more">Show details</span>
+              <span class="tl-toggle-less">Hide details</span>
+            </button>
+          
+          </div>
+        </div>
 
-
- 
-        <!-- =========================================
-                CONFERENCES  
-        ==========================================-->
-        <section id="speakerat">
-            <div class="container">
-                <div class="row">
-                    <div class="section-title wow  a1" >
-                        <h2> <i class="fa fa-suitcase"></i>Speaker at</h2>
-                    </div>
-                    <div class="cd-container" id="ed-timeline">
-
-                        <div class="cd-timeline-block wow  a3" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>October 2024</p> 
-                				<a href="https://devfest.istanbul/schedule"><h2>DevFest Istanbul 2024</h2></a>
-                				<span>You will love becoming a fullstack developer with Kotlin<p>Istanbul, Turkey 🇹🇷</p></span>
-                                <p> Kotlin is much more than just a language; it is a complete ecosystem! From backend development to cross-platform front-end development, and even data science, it is everywhere. This is part of the DNA of Kotlin since its creation and grows exponentially especially with the latest Google I/O and KotlinConf 2024.
-                                    This talk demonstrates how developers can easily become fullstack ones by adopting Kotlin. We will share three demos covering different stacks of development including experimental ones. We will achieve all of this by keeping a clean architecture and integrating libraries such as Ktor client/server and DataFrame.
-                                    By the end of this presentation, you will be delighted to realize how easy and pleasant it is to kick-start development of mobile, desktop, web, backend, data-science apps. Even more app stacks are already in your reach thanks to Kotlin!</p>
-                               
-                			</div> 
-                		</div> 
-    
-                        <div class="cd-timeline-block wow  a3" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>September 2024</p> 
-                				<a href="https://2024.droidkaigi.jp/"><h2>DroidKaigi 2024</h2></a>
-                				<span>You will 💜 Becoming a fullstack developer with your Android skills<p>Tokyo, Japan 🇯🇵</p></span>
-                                <p> Kotlin is much more than just a language; it is a complete ecosystem! From backend development to cross-platform front-end development, and even data science, it is everywhere. This is part of the DNA of Kotlin since its creation and grows exponentially especially with the latest Google IO and KotlinConf 2024.
-                                    This talk demonstrates how Android devs can easily become fullstack using their existing Kotlin skills. We will share three demos covering different stacks of development including exotic and funny ones. We will achieve all of this by keeping our favorite Jetpack libraries (such as navigation, Room and preferences datastore) and integrating new ones (such as Ktor client/server, DataFrame).
-                                    By the end of this presentation, you will be delighted to realize how easy and pleasant it is to kick-start development for other targets than Android. Indeed, in addition to iOS, desktop, web, backend, and data-science apps, even more app stacks are already in your reach.</p>
-                                <ul>    
-                                    <li> <a href="https://2024.droidkaigi.jp/en/timetable/687445/">🗓️ Schedule</a></li>
-                                    <li> <a href="https://www.youtube.com/watch?v=2-6-0-1-2-3">📺 Video</a></li>
-                                    <li><a href="https://speakerdeck.com/brah/droidkaigi-2024-you-will-becoming-a-fullstack-developer-with-your-android-skills">🪧 Slides</a></li>
-                                </ul>
-                			</div> 
-                		</div> 
-
-                        <div class="cd-timeline-block wow  a3" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>June 19th 2024</p> 
-                				<a href="https://worldline.tech/tex/event/techforum/2024-france/agenda"><h2>Techforum France 2024</h2></a>
-                				<span>You'll 💜 Kotlin and not only for Android<p>Seclin, France 🇫🇷</p></span>
-                                <p>Are you not passionate about server-side development? For many Android developers, it is challenging to delve into backend or web technologies (too much object-oriented, verbose and/or outdated languages, dynamic typing, etc.). With the evolution of Kotlin, now everything is possible. The idea of this conference is to show you Kotlin's advances in frontend development through Compose multiplatform (mobile, desktop, and web) and full stack development with KMP. We will also discuss the perspectives and exciting future of the ecosystem.</p>
-                                <ul>    
-                                    <li> <a href="https://worldline.tech/tex/replay/video/techforum/2024-france/0fd91317-afaf-48bf-9700-2b3c6c94605d">🗓️ Schedule & replay </a></li>
-                                </ul>
-                			</div> 
-                		</div> 
-
-                        <div class="cd-timeline-block wow  a3" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>April 29th 2024</p> 
-                				<a href="https://mixitconf.org/"><h2>MixIT 2024</h2></a>
-                				<span>Développement front et back en Kotlin. Une visite guidée de KMP (Workshop)<p>Lyon, France 🇫🇷</p></span>
-                                <p>Kotlin et son écosystème riche est un véritable couteau suisse qui permet de développer facilement de nombreux types d'applications : serveurs, interfaces en ligne de commande (CLI), clients lourds, applications mobiles, etc.
-
-                                    En attendant l'arrivée de Kotlin 2.0, n'est-ce pas le moment idéal de voir tout qu'on peut de faire actuellement et dans le futur en Kotlin ?
-                                    
-                                    Cet atelier vous permettra de découvrir comment développer différents types d'applications aux travers d'exercices pratiques.
-                                    
-                                    Voici un tour d'horizon de ce que vous allez y découvrir :
-                                    
-                                    Le meilleur des fonctionnalités du language Kotlin (Null safety, la programmation fonctionnelle...)
-                                    Développer une API Rest avec Spring Boot, avec Ktor
-                                    Développer un monorepo Kotlin multi-plateforme avec un serveur et des application web, desktop, iOS et Android
-                                    Et bien d'autres fonctionnalités #WASM, #Kotlin Native, #Coroutines #DataScience...
-                                    N'hésitez plus, installez la dernière version d'Android Studio et venez partager cette session avec nous 🚀</p>
-                                <ul>    
-                                    <li> <a href="https://mixitconf.org/2024/developpement-front-et-back-en-kotlin-une-visite-guidee-de-kmp">🗓️ Schedule</a></li>
-                                </ul>
-                			</div> 
-                		</div> 
-
-                        <div class="cd-timeline-block wow  a3" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>February 15th 2024</p> 
-                				<a href="https://worldline.tech/tex/event/techforum/2024-france/agenda"><h2>Lille Android User Group</h2></a>
-                				<span>Vous allez aimer KMP et pas seulement pour Android<p>Lille, France 🇫🇷</p></span>
-                                <p>Le développement côté serveur ne vous passionne pas ?
-
-                                    Pour beaucoup de développeurs Android, difficile de mettre la main dans des technos backend ou web (trop d’orienté objet, langages verbeux et / ou vieillissants, typage dynamique, etc.). Avec l’évolution de Kotlin, tout est dorénavant possible.
-                                    L’idée de cette conférence est de vous montrer les avancées de Kotlin dans le cadre du développement frontend via Compose multiplatform (mobile, bureau et web) et du développement full stack avec KMP.
-                                    Nous parlerons également des perspectives et du futur excitant de l’écosystème.</p>
-                                <ul>    
-                                    <li> <a href="https://www.meetup.com/fr-FR/lille-android-user-group/events/299031124/?eventorigin=group_events_list">🗓️ Schedule </a></li>
-                                    <li> <a href="https://www.youtube.com/watch?v=MLoFyf6EM9U">📺 Video</a></li>
-                                </ul>
-                			</div> 
-                		</div> 
-
-                        <div class="cd-timeline-block wow  a3" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>October 4th 2023</p> 
-                				<a href="https://vimeo.com/871753635/f228fae8d1"><h2>Mobile DevOps Summit 2023</h2></a>
-                				<span> From Android to Multiplatform: leveraging the full potential of Kotlin <p>Online</p></span>
-                                <p>Kotlin is a modern and powerful programming language with an ecosystem that enables targeting various platforms and developing all types of apps: servers, mobile apps, web apps, and desktop applications. This means that Android developers are very close to becoming Fullstack and cross-platform developers !
-
-                                    Participants will:
-                                    - Initiate a cross platform app (web, mobile iOS/Android and desktop) with Kotlin Multiplatform (KMP) and Compose Multiplatform
-                                    - See live example of other Kotlin possibilities such as a Spring Rest API, Kotlin WASM, Kotlin/JS.
-                                    
-                                    The workshop material provides many practical exercices as well as some reading. So, if you want to code or to read, please come to our session.</p>
-                                <ul>    
-                                    <li> <a href="https://bitrise.io/resources/events/mobile-devops-summit-2023">🗓️ Schedule </a></li>
-                                    <li> <a href="https://vimeo.com/871753635/f228fae8d1">📺 Video</a></li>
-                                </ul>
-                			</div> 
-                		</div> 
-
-
-                       
-                        <div class="cd-timeline-block wow  a3" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>June 7th 2023</p> 
-                				<a href="https://2023.jnation.pt/"><h2>JNation 2023 (Workshop)</h2></a>
-                				<span>Let's discover the many possibilities of Kotlin (Workshop)<p>Coimbra, Portugal 🇵🇹</p></span>
-                                <p>Kotlin is a versatile programming language that allows to develop many types of apps: servers, CLIs, Desktop app, mobile apps, etc. This makes the Kotlin ecosystem a very interesting and rich one. So why not take some time to explore this the many possibilities of Kotlin with some code 💪.
-
-                                    This coding workshop will show you how to develop different types of apps using Kotlin with practical exercises and solutions. It has the following plan:
-                                    
-                                    - Notable Kotlin Features
-                                    - Development of a Rest API with Spring Boot
-                                    - Development of a Rest API with Ktor
-                                    - Development of a multi-platform web, desktop and Android application with Compose Multiplatform
-                                    - Development of a Kotlin Multiplatform Mobile (KMM) project for iOS and Android
-                                    - Other Kotlin features: KMP, Kotlin Native, Coroutines, etc.
-                                    
-                                    Here is the list of prerequisites:
-                                    - A JDK (preferably the latest LTS version)
-                                    - IntelliJ (Ultimate or Community) preferably, or VSCode with a Kotlin extension.
-                                    - For the mobile part with KMM: Android Studio + the "kotlin multiplatform mobile" plugin.
-                                    - An Android SDK: can be installed with IntelliJ or Android Studio
-                                    
-                                    The workshop material is available here: https://worldline.github.io/learning-kotlin/
-                                    
-                                    The source code for this workshop (website and solutions) is available here: https://github.com/worldline/learning-kotlin</p>
-                                <ul>    
-                                    <li> <a href="https://2023.jnation.pt/sessions/">🗓️ Schedule </a></li>
-                                </ul>
-                			</div> 
-                		</div> 
-
-                        <div class="cd-timeline-block wow  a3" >
-                			<div class="cd-timeline-content col m5 s12 z-depth-1">
-								<p>April 13th 2023</p> 
-                				<a href="https://www.devoxx.fr/accueil-2023/"><h2>Devoxx France 2023 (Workshop)</h2></a>
-                				<span> Let's discover the amazing possibilities of Kotlin (Workshop)<p>Paris, France 🇫🇷</p></span>
-                                <p>Kotlin is a versatile programming language that allows to develop many types of apps: servers, CLIs, Desktop apps, mobile apps, etc. This makes the Kotlin ecosystem very interesting and rich. So why not take some time to explore the many possibilities of Kotlin</p>
-
-                			</div> 
-                		</div> 
-
-                    </div>
-                </div>
+        <div class="tl-item reveal">
+          <div class="tl-marker"><span class="tl-dot"></span></div>
+          <div class="tl-card">
+            <p class="tl-date">Feb 2009 - Jul 2009 (6 months)</p>
+            <h3>Intern as Web Developer</h3>
+            <p class="tl-sub">Orange, Internet services IT Operations and maintenance · Lyon, FR</p>
+            
+            <div class="tl-body"><p><b>Industrialization of daily quality of service reports for Orange France DNS platforms</b></p>
+            <ul>
+              <li>Technical follow-up of the project.</li>
+              <li>Design of the application.</li>
+              <li>Development of the application.</li>
+            </ul>
             </div>
-        </section>
+            <button class="tl-toggle" type="button" aria-expanded="false">
+              <span class="tl-toggle-more">Show details</span>
+              <span class="tl-toggle-less">Hide details</span>
+            </button>
+          
+          </div>
+        </div>
 
-
-         <!-- =========================================
-                Trainings  
-        ==========================================-->
-
-
-
-        <section id="trainings">
-            <div class="container">
-                <div class="row">
-                    <div class="section-title wow  a1" >
-                        <h2> <i class="fa fa-suitcase"></i>Trainings</h2>
-                    </div>
-                    <div class="skill">
-    
-                        <table >
-                            <thead>
-                              <tr>
-                                  <th>Name</th>
-                                  <th>Abstract</th>
-                                  <th>Link</th>
-                              </tr>
-                            </thead>
-                    
-                            <tbody>
-
-                                <tr>
-                                <td><b>Generative AI for developers</b></td>
-                                <td>This training will cover the basics of generative AI and its applications in the software development lifecycle. We will explore how generative AI can be used to automate code generation, testing, and documentation, as well as its potential impact on software development processes and best practices for integrating it into your workflow. It is also introducing Agentic development concepts.</td>
-                                <td><a href="https://worldline.github.io/learning-ai/">🌐</a></td>
-                                </tr>
-                                <tr>
-                                <td><b>Flutter</b></td>
-                                <td>Flutter is Google’s UI toolkit for building beautiful, natively compiled applications for mobile, web, and desktop from a single codebase.</td>
-                                <td><a href="https://gbrah.github.io/learning-2023-flutter/"> 🌐</a></td>
-                              </tr>
-                              <tr>
-                                <td><b>Kotlin Multiplatform</b></td>
-                                <td>Kotlin is a modern and powerful programming language with an ecosystem that enables targeting various platforms and developing all types of apps: servers, mobile apps, web apps, and desktop applications. This means that Android developers are very close to becoming Fullstack and cross-platform developers !
-                                <td><a href="https://wrl.li/kmp">🌐</a></td>
-                              </tr>
-                                <tr>
-                                <td><b>DevOps for developers</b></td>
-                                <td>A pragmatic approach to learn basic principles of DevOps for developers including Continuous Integration, Continuous Delivery, and Infrastructure as Code.</td>
-                                <td><a href="https://gbrah.github.io/learning-2023-devops">🌐</a></td>
-                              </tr>
-                              <tr>
-                                <td><b>Android</b></td>
-                                <td>Android is a mobile operating system developed by Google. It is based on the Linux kernel and is used by more than 3.5 billion mobile devices around the world.</td>
-                                <td><a href="https://gbrah.github.io/learning-android"> 🌐</a></td>
-                              </tr>
-                              <tr>
-                                <td><b>POO with Java</b></td>
-                                <td>A practical introduction to Object-Oriented Programming (OOP) with Java. This course will cover the basics of OOP, including classes, objects, inheritance, polymorphism, and encapsulation.</td>
-                                <td><a href="https://gbrah.github.io/learning-poo">🌐</a></td>
-                              </tr>
-                            </tbody>
-                          </table>
-                                
-
-                    </div>
-                </div>
+        <div class="tl-item reveal">
+          <div class="tl-marker"><span class="tl-dot"></span></div>
+          <div class="tl-card">
+            <p class="tl-date">Feb 2008 - Jul 2008 (6 months)</p>
+            <h3>Intern as Web Developer</h3>
+            <p class="tl-sub">EOLAS, groupe Business &amp; Decision · Grenoble, FR</p>
+            
+            <div class="tl-body"><p><b>Redesign of the MyEolas intranet; interface for the administration and use of the customer base, management of the company's life and invoicing</b></p>
+            <ul>
+              <li>Training on the Orange network topology.</li>
+              <li>Extraction of QoS metrics (Perl, Shell, Unix).</li>
+              <li>Creation of an interface to generate and consult operational and application reports (HTML5, CSS3, Zend Framework).</li>
+            </ul>
             </div>
-        </section>
+            <button class="tl-toggle" type="button" aria-expanded="false">
+              <span class="tl-toggle-more">Show details</span>
+              <span class="tl-toggle-less">Hide details</span>
+            </button>
+          
+          </div>
+        </div>
 
+      </div>
+    </div>
+  </section>
 
-    </br>
-       </body>
-    </body>
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="wrap">
+      <h2 class="section-title reveal"><svg class="icon"><use href="#i-school"/></svg>Education</h2>
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <div class="tl-marker"><span class="tl-dot"></span></div>
+          <div class="tl-card">
+            <p class="tl-date">2020</p>
+            <h3><a href="https://www.hec.edu/" target="_blank" rel="noopener">HEC Paris</a></h3>
+            <p class="tl-sub">HEC/Worldline executive education · Paris, FR</p>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-marker"><span class="tl-dot"></span></div>
+          <div class="tl-card">
+            <p class="tl-date">From 2008-2011</p>
+            <h3><a href="https://www.insa-lyon.fr/" target="_blank" rel="noopener">Institut National des Sciences Appliquées (INSA)</a></h3>
+            <p class="tl-sub">Engineering degree, Telecommunications Services and Uses Department · Lyon, FR</p>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-marker"><span class="tl-dot"></span></div>
+          <div class="tl-card">
+            <p class="tl-date">2010-2011 (6 months)</p>
+            <h3><a href="http://cs.aalto.fi/en/" target="_blank" rel="noopener">Aalto University School of Science</a></h3>
+            <p class="tl-sub">Department of Computer Science and Engineering (Academic Exchange) · Helsinki, FI</p>
+            
+            <div class="tl-body"><ul>
+              <li>Embedded system project: creation of a remote controlled car with cruise control.</li>
+              <li>Realization of a PowerPoint distributed on MeeGo OS and Android.</li>
+              <li>R&amp;D: participation in the porting of the Host Identity network protocol on Android.</li>
+            </ul>
+            </div>
+            <button class="tl-toggle" type="button" aria-expanded="false">
+              <span class="tl-toggle-more">Show details</span>
+              <span class="tl-toggle-less">Hide details</span>
+            </button>
+          
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-marker"><span class="tl-dot"></span></div>
+          <div class="tl-card">
+            <p class="tl-date">From 2006 to 2008 (2 years)</p>
+            <h3><a href="https://iut1.univ-grenoble-alpes.fr/" target="_blank" rel="noopener">Université Grenoble Alpes</a></h3>
+            <p class="tl-sub">University Diploma in Technology (DUT), Network &amp; Telecommunication (GTR) · Grenoble, FR</p>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-marker"><span class="tl-dot"></span></div>
+          <div class="tl-card">
+            <p class="tl-date">2006</p>
+            <h3><a href="https://www.saintadrien-lasalle.fr/" target="_blank" rel="noopener">Saint Adrien La Salle</a></h3>
+            <p class="tl-sub">Scientific Baccalaureate · Lille, FR</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SPEAKER AT -->
+  <section id="speakerat" class="section">
+    <div class="wrap">
+      <h2 class="section-title reveal"><svg class="icon"><use href="#i-mic"/></svg>Speaker at</h2>
+      <div class="h-timeline reveal">
+        <div class="h-track-wrap" id="h-track-wrap">
+          <div class="h-tracks" id="h-tracks"></div>
+          <div class="h-points">
+
+            <button class="h-point" type="button" data-target="talk-0">
+              <span class="h-dot"></span>
+              <span class="h-date">October 2024</span>
+              <span class="h-name">DevFest Istanbul 2024</span>
+            </button>
+
+            <button class="h-point" type="button" data-target="talk-1">
+              <span class="h-dot"></span>
+              <span class="h-date">September 2024</span>
+              <span class="h-name">DroidKaigi 2024</span>
+            </button>
+
+            <button class="h-point" type="button" data-target="talk-2">
+              <span class="h-dot"></span>
+              <span class="h-date">June 2024</span>
+              <span class="h-name">Techforum France 2024</span>
+            </button>
+
+            <button class="h-point" type="button" data-target="talk-3">
+              <span class="h-dot"></span>
+              <span class="h-date">April 2024</span>
+              <span class="h-name">MixIT 2024</span>
+            </button>
+
+            <button class="h-point" type="button" data-target="talk-4">
+              <span class="h-dot"></span>
+              <span class="h-date">February 2024</span>
+              <span class="h-name">Lille Android User Group</span>
+            </button>
+
+            <button class="h-point" type="button" data-target="talk-5">
+              <span class="h-dot"></span>
+              <span class="h-date">October 2023</span>
+              <span class="h-name">Mobile DevOps Summit 2023</span>
+            </button>
+
+            <button class="h-point" type="button" data-target="talk-6">
+              <span class="h-dot"></span>
+              <span class="h-date">June 2023</span>
+              <span class="h-name">JNation 2023</span>
+            </button>
+
+            <button class="h-point" type="button" data-target="talk-7">
+              <span class="h-dot"></span>
+              <span class="h-date">April 2023</span>
+              <span class="h-name">Devoxx France 2023</span>
+            </button>
+
+          </div>
+        </div>
+      </div>
+
+      <dialog id="speaker-dialog" class="speaker-dialog">
+        <div class="dialog-inner">
+          <button class="dialog-close" type="button" aria-label="Close">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z"/></svg>
+          </button>
+          <div id="speaker-dialog-content"></div>
+        </div>
+      </dialog>
+
+      <template id="talk-0">
+        <p class="dlg-date">October 2024</p>
+        <h3><a href="https://devfest.istanbul/schedule" target="_blank" rel="noopener">DevFest Istanbul 2024</a></h3>
+        <p class="dlg-sub">You will love becoming a fullstack developer with Kotlin · Istanbul, Turkey</p>
+        <p>Kotlin is much more than just a language; it is a complete ecosystem! From backend development to cross-platform front-end development, and even data science, it is everywhere. This is part of the DNA of Kotlin since its creation and grows exponentially especially with the latest Google I/O and KotlinConf 2024. This talk demonstrates how developers can easily become fullstack ones by adopting Kotlin. We will share three demos covering different stacks of development including experimental ones, keeping a clean architecture and integrating libraries such as Ktor client/server and DataFrame.</p>
+      </template>
+
+      <template id="talk-1">
+        <p class="dlg-date">September 2024</p>
+        <h3><a href="https://2024.droidkaigi.jp/" target="_blank" rel="noopener">DroidKaigi 2024</a></h3>
+        <p class="dlg-sub">You will Becoming a fullstack developer with your Android skills · Tokyo, Japan</p>
+        <p>Kotlin is much more than just a language; it is a complete ecosystem! This talk demonstrates how Android devs can easily become fullstack using their existing Kotlin skills, keeping favorite Jetpack libraries (navigation, Room, preferences datastore) and integrating new ones (Ktor client/server, DataFrame).</p>
+        <ul>
+          <li><a href="https://2024.droidkaigi.jp/en/timetable/687445/" target="_blank" rel="noopener"><svg class="icon icon-inline"><use href="#i-calendar"/></svg>Schedule</a></li>
+          <li><a href="https://www.youtube.com/watch?v=2-6-0-1-2-3" target="_blank" rel="noopener"><svg class="icon icon-inline"><use href="#i-play"/></svg>Video</a></li>
+          <li><a href="https://speakerdeck.com/brah/droidkaigi-2024-you-will-becoming-a-fullstack-developer-with-your-android-skills" target="_blank" rel="noopener"><svg class="icon icon-inline"><use href="#i-slides"/></svg>Slides</a></li>
+        </ul>
+      </template>
+
+      <template id="talk-2">
+        <p class="dlg-date">June 19th 2024</p>
+        <h3><a href="https://worldline.tech/tex/event/techforum/2024-france/agenda" target="_blank" rel="noopener">Techforum France 2024</a></h3>
+        <p class="dlg-sub">You'll Kotlin and not only for Android · Seclin, France</p>
+        <p>The idea of this conference is to show Kotlin's advances in frontend development through Compose Multiplatform (mobile, desktop, and web) and full stack development with KMP.</p>
+        <ul><li><a href="https://worldline.tech/tex/replay/video/techforum/2024-france/0fd91317-afaf-48bf-9700-2b3c6c94605d" target="_blank" rel="noopener"><svg class="icon icon-inline"><use href="#i-calendar"/></svg>Schedule &amp; replay</a></li></ul>
+      </template>
+
+      <template id="talk-3">
+        <p class="dlg-date">April 29th 2024</p>
+        <h3><a href="https://mixitconf.org/" target="_blank" rel="noopener">MixIT 2024</a></h3>
+        <p class="dlg-sub">Développement front et back en Kotlin. Une visite guidée de KMP (Workshop) · Lyon, France</p>
+        <p>Kotlin et son écosystème riche est un véritable couteau suisse qui permet de développer facilement de nombreux types d'applications : serveurs, CLI, clients lourds, applications mobiles, etc. Cet atelier permet de découvrir comment développer différents types d'applications au travers d'exercices pratiques : null safety et programmation fonctionnelle, API Rest avec Spring Boot et Ktor, monorepo multiplateforme (serveur, web, desktop, iOS, Android), et bien d'autres fonctionnalités (WASM, Kotlin Native, Coroutines, DataScience...).</p>
+        <ul><li><a href="https://mixitconf.org/2024/developpement-front-et-back-en-kotlin-une-visite-guidee-de-kmp" target="_blank" rel="noopener"><svg class="icon icon-inline"><use href="#i-calendar"/></svg>Schedule</a></li></ul>
+      </template>
+
+      <template id="talk-4">
+        <p class="dlg-date">February 15th 2024</p>
+        <h3><a href="https://worldline.tech/tex/event/techforum/2024-france/agenda" target="_blank" rel="noopener">Lille Android User Group</a></h3>
+        <p class="dlg-sub">Vous allez aimer KMP et pas seulement pour Android · Lille, France</p>
+        <p>L'idée de cette conférence est de montrer les avancées de Kotlin dans le cadre du développement frontend via Compose Multiplatform (mobile, bureau et web) et du développement full stack avec KMP.</p>
+        <ul>
+          <li><a href="https://www.meetup.com/fr-FR/lille-android-user-group/events/299031124/?eventorigin=group_events_list" target="_blank" rel="noopener"><svg class="icon icon-inline"><use href="#i-calendar"/></svg>Schedule</a></li>
+          <li><a href="https://www.youtube.com/watch?v=MLoFyf6EM9U" target="_blank" rel="noopener"><svg class="icon icon-inline"><use href="#i-play"/></svg>Video</a></li>
+        </ul>
+      </template>
+
+      <template id="talk-5">
+        <p class="dlg-date">October 4th 2023</p>
+        <h3><a href="https://vimeo.com/871753635/f228fae8d1" target="_blank" rel="noopener">Mobile DevOps Summit 2023</a></h3>
+        <p class="dlg-sub">From Android to Multiplatform: leveraging the full potential of Kotlin · Online</p>
+        <p>Participants initiate a cross platform app (web, mobile iOS/Android and desktop) with Kotlin Multiplatform (KMP) and Compose Multiplatform, and see live examples of other Kotlin possibilities such as a Spring Rest API, Kotlin WASM, Kotlin/JS.</p>
+        <ul>
+          <li><a href="https://bitrise.io/resources/events/mobile-devops-summit-2023" target="_blank" rel="noopener"><svg class="icon icon-inline"><use href="#i-calendar"/></svg>Schedule</a></li>
+          <li><a href="https://vimeo.com/871753635/f228fae8d1" target="_blank" rel="noopener"><svg class="icon icon-inline"><use href="#i-play"/></svg>Video</a></li>
+        </ul>
+      </template>
+
+      <template id="talk-6">
+        <p class="dlg-date">June 7th 2023</p>
+        <h3><a href="https://2023.jnation.pt/" target="_blank" rel="noopener">JNation 2023 (Workshop)</a></h3>
+        <p class="dlg-sub">Let's discover the many possibilities of Kotlin (Workshop) · Coimbra, Portugal</p>
+        <p>A coding workshop covering notable Kotlin features, a Rest API with Spring Boot, a Rest API with Ktor, a multiplatform web/desktop/Android app with Compose Multiplatform, a KMM project for iOS and Android, and more (KMP, Kotlin Native, Coroutines...).</p>
+        <ul><li><a href="https://2023.jnation.pt/sessions/" target="_blank" rel="noopener"><svg class="icon icon-inline"><use href="#i-calendar"/></svg>Schedule</a></li></ul>
+      </template>
+
+      <template id="talk-7">
+        <p class="dlg-date">April 13th 2023</p>
+        <h3><a href="https://www.devoxx.fr/accueil-2023/" target="_blank" rel="noopener">Devoxx France 2023 (Workshop)</a></h3>
+        <p class="dlg-sub">Let's discover the amazing possibilities of Kotlin (Workshop) · Paris, France</p>
+        <p>Kotlin is a versatile programming language that allows developing many types of apps: servers, CLIs, desktop apps, mobile apps, etc. This makes the Kotlin ecosystem very interesting and rich.</p>
+      </template>
+    </div>
+  </section>
+
+  <!-- TRAININGS -->
+  <section id="trainings" class="section">
+    <div class="wrap">
+      <h2 class="section-title reveal"><svg class="icon"><use href="#i-book"/></svg>Trainings</h2>
+      <div class="card reveal">
+
+        <div class="tabs" role="tablist">
+          <button class="tab active" type="button" role="tab" aria-selected="true" data-tab="ai">AI for Tech</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-tab="kmp">Kotlin Multiplatform</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-tab="flutter">Flutter</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-tab="android">Android</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-tab="devops">DevOps</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-tab="poo">POO with Java</button>
+        </div>
+
+        <div class="tab-panel training-panel" data-panel="ai" role="tabpanel">
+          <p>This course is designed for developers aiming to harness the capabilities of generative artificial intelligence in their software development processes and their application services. It provides a comprehensive overview of generative AI, covering its significance, foundational concepts, and practical applications.</p>
+          <p><b>Module 1: Mastering LLMs throughout the Software Development Lifecycle (SDLC)</b><br>This part equips developers with practical AI skills across the full software development application lifecycle. It covers foundational LLM concepts, prompting techniques for coding tasks, an LLMs clients overview, and AI-powered coding tools in IDEs and on the command line. At the end, developers have an immediately operational toolkit to accelerate their daily tasks.</p>
+          <p><b>Module 2: Building Intelligent Applications</b><br>This part focuses on embedding generative and agentic AI directly into software products, services, and architectures. It covers LLM API consumption, context-aware frameworks, RAG pipelines, and the shift toward autonomous agent systems using frameworks (e.g. LangChain) and protocols (e.g. MCP). It also introduces node-based tools for visually orchestrating complex multi-agent workflows without deep low-level implementation.</p>
+          <a href="https://worldline.github.io/learning-ai/" target="_blank" rel="noopener" class="btn btn-outline"><svg class="icon icon-inline"><use href="#i-globe"/></svg>Open training</a>
+        </div>
+
+        <div class="tab-panel training-panel" data-panel="kmp" role="tabpanel" hidden>
+          <p>Kotlin is a modern and powerful programming language with an ecosystem that enables targeting various platforms and developing all types of apps: servers, mobile, web, and desktop applications.</p>
+          <a href="https://wrl.li/kmp" target="_blank" rel="noopener" class="btn btn-outline"><svg class="icon icon-inline"><use href="#i-globe"/></svg>Open training</a>
+        </div>
+
+        <div class="tab-panel training-panel" data-panel="flutter" role="tabpanel" hidden>
+          <p>Flutter is Google's UI toolkit for building beautiful, natively compiled applications for mobile, web, and desktop from a single codebase.</p>
+          <a href="https://gbrah.github.io/learning-2023-flutter/" target="_blank" rel="noopener" class="btn btn-outline"><svg class="icon icon-inline"><use href="#i-globe"/></svg>Open training</a>
+        </div>
+
+        <div class="tab-panel training-panel" data-panel="android" role="tabpanel" hidden>
+          <p>Android is a mobile operating system developed by Google, based on the Linux kernel and used by more than 3.5 billion mobile devices around the world.</p>
+          <a href="https://gbrah.github.io/learning-android" target="_blank" rel="noopener" class="btn btn-outline"><svg class="icon icon-inline"><use href="#i-globe"/></svg>Open training</a>
+        </div>
+
+        <div class="tab-panel training-panel" data-panel="devops" role="tabpanel" hidden>
+          <p>A pragmatic approach to learning the basic principles of DevOps for developers, including Continuous Integration, Continuous Delivery, and Infrastructure as Code.</p>
+          <a href="https://gbrah.github.io/learning-2023-devops" target="_blank" rel="noopener" class="btn btn-outline"><svg class="icon icon-inline"><use href="#i-globe"/></svg>Open training</a>
+        </div>
+
+        <div class="tab-panel training-panel" data-panel="poo" role="tabpanel" hidden>
+          <p>A practical introduction to Object-Oriented Programming (OOP) with Java: classes, objects, inheritance, polymorphism, and encapsulation.</p>
+          <a href="https://gbrah.github.io/learning-poo" target="_blank" rel="noopener" class="btn btn-outline"><svg class="icon icon-inline"><use href="#i-globe"/></svg>Open training</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; Ibrahim Gharbi &middot; 2026</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
 </html>
