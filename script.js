@@ -90,7 +90,7 @@ if (speakerDialog) {
   const dialogContent = document.getElementById('speaker-dialog-content');
   const dialogClose = speakerDialog.querySelector('.dialog-close');
 
-  document.querySelectorAll('.h-point').forEach((btn) => {
+  document.querySelectorAll('.h-point[data-target]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const template = document.getElementById(btn.dataset.target);
       dialogContent.replaceChildren(template.content.cloneNode(true));
